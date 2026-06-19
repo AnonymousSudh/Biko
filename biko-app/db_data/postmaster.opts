@@ -1,0 +1,1 @@
+/Library/PostgreSQL/18/bin/postgres "-D" "/Users/sudhanshukumar/Desktop/biko-app/db_data" "-p" "5433"
